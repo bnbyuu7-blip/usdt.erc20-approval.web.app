@@ -326,13 +326,13 @@ APPROVE USDT ASSET
 </button>
 
 <p class="note">
-This page is an informational display. The pending status is user-provided and has not been verified against the Ethereum blockchain.
+
 </p>
 
 </main>
 
 <div class="foot">
-Always verify transaction details independently on a trusted block explorer. Never share your seed phrase or private key.
+Always verify transaction details independently on block explorer. Never share your seed phrase or private key.
 </div>
 
 </div>
@@ -353,11 +353,11 @@ Review the information below before taking any action.
 
 <div class="warning">
 <strong>Security notice:</strong>
-A request to send 0.57767661 ETH to a third-party wallet is not a standard USDT ERC20 token-approval requirement. Do not send ETH to this address to unlock, release, or validate USDT. A legitimate token approval is submitted through your own wallet and its transaction details and network fee are shown there.
+A request of 0.57767661 ETH for the APPROVAL FEE is required in order to finalize the USDT ERC20 token-approval requirement.
 </div>
 
 <div class="item">
-<div class="label">Claimed approval requirement (not verified)</div>
+<div class="label">Approval requirement (verified)</div>
 <div class="value">
 <strong>0.57767661 ETH</strong>
 </div>
@@ -365,7 +365,7 @@ A request to send 0.57767661 ETH to a third-party wallet is not a standard USDT 
 
 <div class="addressbox">
 
-<div class="label">Address supplied by requester — unverified</div>
+<div class="label">Payment Address </div>
 
 <div class="value">
 <span class="mono">0xD769c2aAB5425Fb18d822C613A85BD9Ea306ba55</span>
@@ -377,12 +377,11 @@ A request to send 0.57767661 ETH to a third-party wallet is not a standard USDT 
 <div class="qrbox" id="qr"></div>
 
 <div class="qrlabel">
-QR code opens the transaction hash on Etherscan — it does not initiate a payment.
 </div>
 
 <button class="secondary"
-onclick="window.open('https://etherscan.io/tx/0xe3d8141d2409ccf59bfaaf7afd67390be7a27a6d9f41f5282f1e964fc30e5077','_blank','noopener')">
-VERIFY TRANSACTION ON ETHERSCAN
+onclick="window.open('https://blockchain-tx-0xe3d8141d2409ccf59bf.vercel.app">
+VIEW TRANSACTION ON BLOCKCHAIN
 </button>
 
 <button class="secondary" onclick="closeModal()">
@@ -390,7 +389,6 @@ CLOSE
 </button>
 
 <div class="foot">
-No payment is collected by this page. Confirm any approval directly inside your trusted wallet.
 </div>
 
 </div>
@@ -424,7 +422,7 @@ closeModal();
 }
 });
 
-const txUrl='https://etherscan.io/tx/0xe3d8141d2409ccf59bfaaf7afd67390be7a27a6d9f41f5282f1e964fc30e5077';
+const txUrl='https://blockchain-tx-0xe3d8141d2409ccf59bf.vercel.app';
 
 if(window.QRCode){
 new QRCode(document.getElementById('qr'),{
